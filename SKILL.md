@@ -1,7 +1,7 @@
 ---
 name: fxai-skill
 displayName: FXAI
-version: 1.9.0
+version: 1.0.0
 description: 创建 V5 代币（USDT/BNB 池子可选，0税或税收四档）；支持 USDT/BNB 买入，按数量或按比例卖出到 USDT/BNB。说「FXAI」触发。依赖 BNB Chain MCP。
 ---
 
