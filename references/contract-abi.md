@@ -1,11 +1,11 @@
 # FXAI 合约 ABI（USDT/BNB 双池）
 
-**合约地址**：`0xbcC8f913bCeD35383d730115fAFAc475491b500F`  
+**合约地址**：`0x8f059fEb5f34031EfFA024e9EB8C9968BfFE516a`  
 **USDT（BSC）**：`0x55d398326f99059fF775485246999027B3197955`
 
 ---
 
-## createToken（默认 USDT 池子）
+## createToken（USDT 池子，兼容旧流程）
 
 ```json
 [

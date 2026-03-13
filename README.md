@@ -6,7 +6,7 @@
 - 买入支持 **USDT / BNB**
 - 卖出支持按数量或按比例，换回 **USDT / BNB**
 
-**FXAI合约（BSC）**：`0xbcC8f913bCeD35383d730115fAFAc475491b500F`
+**FlapSkill 合约（BSC）**：`0x8f059fEb5f34031EfFA024e9EB8C9968BfFE516a`
 
 ---
 

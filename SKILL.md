@@ -1,7 +1,7 @@
 ---
 name: fxai-skill
 displayName: FXAI
-version: 1.0.1
+version: 1.0.3
 description: 创建 V5 代币（USDT/BNB 池子可选，0税或税收四档）；支持 USDT/BNB 买入，按数量或按比例卖出到 USDT/BNB。说「FXAI」触发。依赖 BNB Chain MCP，且 MCP env 中必须配置 PRIVATE_KEY。
 ---
 
@@ -13,7 +13,7 @@ description: 创建 V5 代币（USDT/BNB 池子可选，0税或税收四档）�
 - 卖出目标代币并换回（`USDT` 或 `BNB`）
 - 按比例卖出（可换回 `USDT` 或 `BNB`）
 
-**FlapSkill 合约地址**：`0xbcC8f913bCeD35383d730115fAFAc475491b500F`  
+**FlapSkill 合约地址**：`0x8f059fEb5f34031EfFA024e9EB8C9968BfFE516a`  
 **USDT（BSC）**：`0x55d398326f99059fF775485246999027B3197955`  
 **前置要求**：已配置 [BNB Chain MCP](https://docs.bnbchain.org/showcase/mcp/skills/) 且 MCP `env` 中必须存在 `PRIVATE_KEY`，否则无法发送任何链上交易。
 
@@ -25,7 +25,7 @@ description: 创建 V5 代币（USDT/BNB 池子可选，0税或税收四档）�
 
 ### 1.1 函数
 
-- `createToken(...)`：默认创建 **USDT 池子**（兼容旧流程）
+- `createToken(...)`：选择创建不同的池子
 - `createTokenWithQuote(..., _quoteMode)`：可选池子
   - `_quoteMode=0` -> USDT
   - `_quoteMode=1` -> BNB
@@ -51,15 +51,15 @@ description: 创建 V5 代币（USDT/BNB 池子可选，0税或税收四档）�
 ### 1.4 MCP 调用
 
 `write_contract`：
-- `contractAddress`: `0xbcC8f913bCeD35383d730115fAFAc475491b500F`
+- `contractAddress`: `0x8f059fEb5f34031EfFA024e9EB8C9968BfFE516a`
 - `abi`: 见 [references/contract-abi.md](references/contract-abi.md)
 - `network`: `bsc`
 
-创建 USDT 池子（兼容）：
+创建 USDT 池子（兼容旧流程）：
 - `functionName`: `createToken`
 - `args`: `[_name, _symbol, _meta, _feeTo, _salt, _taxRate, _mktBps, _dividendBps, _deflationBps, _lpBps, _minimumShareBalance]`
 
-创建可选池子：
+创建 BNB 池子（默认）或显式选择池子：
 - `functionName`: `createTokenWithQuote`
 - `args`: `[_name, _symbol, _meta, _feeTo, _salt, _taxRate, _mktBps, _dividendBps, _deflationBps, _lpBps, _minimumShareBalance, _quoteMode]`
 
@@ -71,7 +71,7 @@ description: 创建 V5 代币（USDT/BNB 池子可选，0税或税收四档）�
 
 1. 先授权 USDT（`approve_token_spending`）
 - `tokenAddress`: `0x55d398326f99059fF775485246999027B3197955`
-- `spenderAddress`: `0xbcC8f913bCeD35383d730115fAFAc475491b500F`
+- `spenderAddress`: `0x8f059fEb5f34031EfFA024e9EB8C9968BfFE516a`
 - `amount`: 人类可读数量（如 `"10"`）
 
 2. 调用：

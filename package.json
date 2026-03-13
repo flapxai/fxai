@@ -1,6 +1,6 @@
 {
   "name": "fxai-skills-scripts",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "description": "FXAI创建代币用：上传 meta、计算 vanity salt",
   "type": "module",
   "scripts": {
