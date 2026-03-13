@@ -1,0 +1,12 @@
+{
+  "name": "FXAI Skills（FXAI）",
+  "tagline": "BSC 创建代币、USDT 买卖，依赖 BNB Chain MCP",
+  "description": "创建 V5 代币（0 税或税收，四档分配）；USDT 买入、按数量或按比例卖出。代币迁移后支持 PancakeSwap V2/V3。说「FXAI」触发。依赖 BNB Chain MCP。",
+  "category": "development",
+  "tags": ["bnb-chain", "bsc", "token", "usdt", "defi", "mcp", "flap"],
+  "version": "1.0.0",
+  "license": "MIT",
+  "pricing": "free",
+  "support_url": "https://github.com/fxai-builder/fxai-skills/issues",
+  "homepage": "https://github.com/fxai-builder/fxai-skills"
+}
