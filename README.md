@@ -23,13 +23,13 @@
 在当前项目中安装（仅当前项目可用）：
 
 ```bash
-npx skills add fxai-builder/fxai-skills
+npx skills add flapxai/fxai
 ```
 
 全局安装（所有项目可用）：
 
 ```bash
-npx skills add fxai-builder/fxai-skills -g
+npx skills add flapxai/fxai -g
 ```
 
 ### OpenClaw
