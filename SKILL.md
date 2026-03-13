@@ -1,8 +1,8 @@
 ---
 name: fxai-skill
 displayName: FXAI
-version: 1.0.0
-description: 创建 V5 代币（USDT/BNB 池子可选，0税或税收四档）；支持 USDT/BNB 买入，按数量或按比例卖出到 USDT/BNB。说「FXAI」触发。依赖 BNB Chain MCP。
+version: 1.0.1
+description: 创建 V5 代币（USDT/BNB 池子可选，0税或税收四档）；支持 USDT/BNB 买入，按数量或按比例卖出到 USDT/BNB。说「FXAI」触发。依赖 BNB Chain MCP，且 MCP env 中必须配置 PRIVATE_KEY。
 ---
 
 # FXAI：创建代币与买卖（USDT / BNB）
@@ -15,7 +15,9 @@ description: 创建 V5 代币（USDT/BNB 池子可选，0税或税收四档）�
 
 **FlapSkill 合约地址**：`0xbcC8f913bCeD35383d730115fAFAc475491b500F`  
 **USDT（BSC）**：`0x55d398326f99059fF775485246999027B3197955`  
-**前置要求**：已配置 [BNB Chain MCP](https://docs.bnbchain.org/showcase/mcp/skills/) 且 `env` 中存在 `PRIVATE_KEY`。
+**前置要求**：已配置 [BNB Chain MCP](https://docs.bnbchain.org/showcase/mcp/skills/) 且 MCP `env` 中必须存在 `PRIVATE_KEY`，否则无法发送任何链上交易。
+
+**外部上传说明**：执行 `scripts/upload-token-meta.js` 时，会把你提供的本地图片文件与简介、官网等元数据上传到 Flap API `https://funcs.flap.sh/api/upload`，用于生成创建代币所需的 `_meta` CID。
 
 ---
 
@@ -41,7 +43,10 @@ description: 创建 V5 代币（USDT/BNB 池子可选，0税或税收四档）�
 - `node scripts/find-vanity-salt.js 8888`（0税）
 - `node scripts/find-vanity-salt.js 7777` 或 `node scripts/find-vanity-salt.js 7777 v2`（有税）
 
-若依赖未安装，先执行 `npm install`。
+注意：
+- `upload-token-meta.js` 会读取本地图片并上传到 `https://funcs.flap.sh/api/upload`
+- `find-vanity-salt.js` 仅在本地计算 `_salt`，不会上传私钥
+- 若依赖未安装，先执行 `npm install`
 
 ### 1.4 MCP 调用
 

@@ -15,6 +15,12 @@
 - 连接 BNB Chain MCP：`npx @bnb-chain/mcp@latest`
 - 在 MCP `env` 中配置 `PRIVATE_KEY`
 
+## 安全与外部请求说明
+
+- 本技能发送链上交易时，依赖 BNB Chain MCP 里的 `PRIVATE_KEY` 完成签名；未配置则无法创建、买入或卖出代币
+- `scripts/upload-token-meta.js` 会读取你提供的本地图片，并把图片、简介、官网等元数据上传到 Flap API `https://funcs.flap.sh/api/upload`
+- `scripts/find-vanity-salt.js` 仅在本地计算代币地址尾号所需的 `_salt`，不会上传私钥
+
 ---
 
 ## 安装
