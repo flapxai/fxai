@@ -48,9 +48,10 @@ clawhub install fxai-skills
 
 ```text
 FXAI 创建代币
-名称：My Token
-符号：MTK
+名称：FXAI
+符号：FXAI
 池子：BNB
+
 税点：3%
 税收地址：0x...
 营销税点：40%
@@ -58,6 +59,10 @@ FXAI 创建代币
 回购销毁税点：20%
 LP回流税点：10%
 最低持币数量：10000
+
+头像：文件位置
+官网：https://github.com/
+简介：这是一个FXAI的代币测试
 ```
 
 ### 买入示例
